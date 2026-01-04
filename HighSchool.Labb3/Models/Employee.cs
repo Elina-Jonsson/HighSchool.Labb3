@@ -10,6 +10,12 @@ public partial class Employee
     public string Title { get; set; } = null!;
 
     public string Name { get; set; } = null!;
+    public decimal MonthlySalary { get; set; }
+    public DateTime HireDate { get; set; }
+
+    public int DepartmentID { get; set; }
+
+    public Department ?Department { get; set; }
 
     public virtual ICollection<ClassTeacher> ClassTeachers { get; set; } = new List<ClassTeacher>();
 

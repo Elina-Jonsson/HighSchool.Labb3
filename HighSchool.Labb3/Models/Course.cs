@@ -9,5 +9,7 @@ public partial class Course
 
     public string? CourseName { get; set; }
 
+    public bool IsActive { get; set; }
+
     public virtual ICollection<StudentCourse> StudentCourses { get; set; } = new List<StudentCourse>();
 }

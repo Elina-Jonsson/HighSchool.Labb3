@@ -28,6 +28,9 @@ public partial class HighschoolDB : DbContext
 
     public virtual DbSet<StudentCourse> StudentCourses { get; set; }
 
+    public virtual DbSet<Department> Department { get; set; }
+
+
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         => optionsBuilder.UseSqlServer("Data Source=LAPTOP-DAN5ORO4;Database=Highschool;Integrated Security=True;Trust Server Certificate=True;");
 
